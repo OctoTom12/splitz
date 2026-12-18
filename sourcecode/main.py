@@ -6,9 +6,9 @@ import gui
 
 #window running
 
-gui.create_widgets(files_setup.splits)
+app = gui.GUI()
 
-gui.mainloop()
+app.create_widgets(files_setup.splits)
 
 # Saveing Config
 files_setup.save_config(files_setup.config)
